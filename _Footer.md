@@ -1,1 +1,1 @@
-First one and the best one.
+Put my thoughts on wiki~
