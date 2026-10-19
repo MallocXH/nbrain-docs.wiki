@@ -1,2 +1,1 @@
-Welcome to the nbrain-docs wiki!
-It is my first wiki.
+我如何把一个高度复杂、依赖人的经验与协调才能运转的研发体系，变成一套能够自我约束、自我验证、持续演进，并且不再依赖我亲自推动的系统？
